@@ -2,8 +2,8 @@
 
 - Install Visual Studio 2019 v16.3 or older, Community edition should work fine. Make sure to pick _".NET desktop development"_ and _"Visual Studio extension development"_ workloads, as well as _".NET 4.6.1 SDK"_ and _".NET 4.6.1 targeting pack"_ components
 - Clone repository
-- Restore NuGet packages
-- Load DPackRx solution and Rebuild All at least once
+- Load DPackRx solution and restore NuGet packages
+- Rebuild All at least once
 - Run with or without Debugger at least once in order to have Experimental instance of Visual Studio register DPack Rx package
 - If DPack Rx menu items are available in the Tools menu then registration was successful
 
