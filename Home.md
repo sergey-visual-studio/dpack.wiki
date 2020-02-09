@@ -1,6 +1,6 @@
 ### Environment Setup
 
-- Install Visual Studio 2019 v16.3 or older, Community edition should would fine. Make sure to pick _".NET desktop development"_ and _"Visual Studio extension development"_ workloads, as well as _".NET 4.6.1 SDK"_ and _".NET 4.6.1 targeting pack"_ components
+- Install Visual Studio 2019 v16.3 or older, Community edition should work fine. Make sure to pick _".NET desktop development"_ and _"Visual Studio extension development"_ workloads, as well as _".NET 4.6.1 SDK"_ and _".NET 4.6.1 targeting pack"_ components
 - Clone repository
 - Restore NuGet packages
 - Load DPackRx solution and Rebuild All at least once
@@ -11,7 +11,7 @@
 
 - Targeted Visual Studio versions: _2017_ and _2019_
 - Targeted .NET version: _4.6.1_
-- Targeted Visual Studio development version: _2019_
+- Targeted Visual Studio development environment version: _2019_
 - UI technology used: _WPF_
 - Dependency Injection library used: [LightInject](https://www.lightinject.net)
 
