@@ -9,9 +9,9 @@
 
 ### Make up of DPack Rx
 
-- Targeted Visual Studio versions: _2017_ and _2019_
+- Targeted Visual Studio versions: _2019_ and _2022_
 - Targeted .NET version: _4.6.1_
-- Targeted Visual Studio development environment version: _2019_
+- Targeted Visual Studio development environment version: _2019_ and _2022_
 - UI technology used: _WPF_
 - Dependency Injection library used: [LightInject](https://www.lightinject.net)
 
